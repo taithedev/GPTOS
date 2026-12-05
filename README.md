@@ -6,7 +6,11 @@ A conversational operating environment by taithedev. **547 command workflows, 26
 
 Paste this into a new chat:
 
+> ⟦ 𝙂𝙋𝙏𝙊𝙎 :: 𝘽𝙊𝙊𝙏 ⟧ ⌬ 0x01
+>
 > Boot GPTOS from https://github.com/taithedev/GPTOS and read BOOT.txt
+
+The Unicode banner is decorative; the plain-text instruction remains the launch request.
 
 You can try pasting the URL alone, but it may be treated as a link to summarize. If browsing is unavailable, copy or upload BOOT.txt and registry/commands.json. Confirm the launch if asked.
 
