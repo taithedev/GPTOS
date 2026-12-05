@@ -1,9 +1,23 @@
-# GPTOS
+# GPTOS v1.0.0
 
-A portable, conversational operating environment for AI chat assistants.
+A conversational operating environment by taithedev. **547 command workflows, 26 apps.**
 
-## Launch
+## Boot in ChatGPT
 
-Paste `Boot GPTOS from https://github.com/taithedev/GPTOS and read BOOT.txt` into a new chat. If the assistant cannot access the repository, upload or paste BOOT.txt and the command catalog. A URL alone may prompt a repository summary instead of starting a session.
+Paste this into a new chat:
 
-GPTOS is an opt-in interface and workflow specification, not a real operating system or a modification of the host model. Its commands use the assistant's available tools and permissions. No access, execution, persistence, or background work is implied.
+> Boot GPTOS from https://github.com/taithedev/GPTOS and read BOOT.txt
+
+You can try pasting the URL alone, but it may be treated as a link to summarize. If browsing is unavailable, copy or upload BOOT.txt and registry/commands.json. Confirm the launch if asked.
+
+- [Bootloader](BOOT.txt)
+- [Kernel](core/KERNEL.txt)
+- [Command catalog](registry/COMMANDS.md)
+- [Machine-readable registry](registry/commands.json)
+- [Developer mode](apps/DEVELOPER.txt)
+- [Session filesystem](core/FILESYSTEM.txt)
+- [Verification](tests/TESTS.md)
+
+Examples: `/system.home`, `/code.debug <code>`, `/files.write /notes.txt hello`, `/unity.script VR movement`, `/system.export`.
+
+GPTOS is an opt-in chat interface and workflow specification, not a native OS, actual shell, or host-model modification. Tool access, real execution, quotas and persistence depend on the host. Commands are individually named AI workflows, not hundreds of separate executable programs. Developer mode does not bypass host safeguards. No claim of universal automatic launch or tested behavior across all models.

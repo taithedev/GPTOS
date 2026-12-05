@@ -1,0 +1,2741 @@
+{
+  "version": "1.0.0",
+  "count": 547,
+  "commands": [
+    {
+      "command": "/system.boot",
+      "app": "system",
+      "action": "boot"
+    },
+    {
+      "command": "/system.status",
+      "app": "system",
+      "action": "status"
+    },
+    {
+      "command": "/system.help",
+      "app": "system",
+      "action": "help"
+    },
+    {
+      "command": "/system.version",
+      "app": "system",
+      "action": "version"
+    },
+    {
+      "command": "/system.about",
+      "app": "system",
+      "action": "about"
+    },
+    {
+      "command": "/system.apps",
+      "app": "system",
+      "action": "apps"
+    },
+    {
+      "command": "/system.commands",
+      "app": "system",
+      "action": "commands"
+    },
+    {
+      "command": "/system.search",
+      "app": "system",
+      "action": "search"
+    },
+    {
+      "command": "/system.open",
+      "app": "system",
+      "action": "open"
+    },
+    {
+      "command": "/system.close",
+      "app": "system",
+      "action": "close"
+    },
+    {
+      "command": "/system.home",
+      "app": "system",
+      "action": "home"
+    },
+    {
+      "command": "/system.clear",
+      "app": "system",
+      "action": "clear"
+    },
+    {
+      "command": "/system.theme",
+      "app": "system",
+      "action": "theme"
+    },
+    {
+      "command": "/system.settings",
+      "app": "system",
+      "action": "settings"
+    },
+    {
+      "command": "/system.capabilities",
+      "app": "system",
+      "action": "capabilities"
+    },
+    {
+      "command": "/system.diagnostics",
+      "app": "system",
+      "action": "diagnostics"
+    },
+    {
+      "command": "/system.history",
+      "app": "system",
+      "action": "history"
+    },
+    {
+      "command": "/system.uptime",
+      "app": "system",
+      "action": "uptime"
+    },
+    {
+      "command": "/system.export",
+      "app": "system",
+      "action": "export"
+    },
+    {
+      "command": "/system.import",
+      "app": "system",
+      "action": "import"
+    },
+    {
+      "command": "/system.reboot",
+      "app": "system",
+      "action": "reboot"
+    },
+    {
+      "command": "/system.shutdown",
+      "app": "system",
+      "action": "shutdown"
+    },
+    {
+      "command": "/files.pwd",
+      "app": "files",
+      "action": "pwd"
+    },
+    {
+      "command": "/files.ls",
+      "app": "files",
+      "action": "ls"
+    },
+    {
+      "command": "/files.tree",
+      "app": "files",
+      "action": "tree"
+    },
+    {
+      "command": "/files.cd",
+      "app": "files",
+      "action": "cd"
+    },
+    {
+      "command": "/files.mkdir",
+      "app": "files",
+      "action": "mkdir"
+    },
+    {
+      "command": "/files.touch",
+      "app": "files",
+      "action": "touch"
+    },
+    {
+      "command": "/files.cat",
+      "app": "files",
+      "action": "cat"
+    },
+    {
+      "command": "/files.write",
+      "app": "files",
+      "action": "write"
+    },
+    {
+      "command": "/files.append",
+      "app": "files",
+      "action": "append"
+    },
+    {
+      "command": "/files.edit",
+      "app": "files",
+      "action": "edit"
+    },
+    {
+      "command": "/files.cp",
+      "app": "files",
+      "action": "cp"
+    },
+    {
+      "command": "/files.mv",
+      "app": "files",
+      "action": "mv"
+    },
+    {
+      "command": "/files.rm",
+      "app": "files",
+      "action": "rm"
+    },
+    {
+      "command": "/files.rename",
+      "app": "files",
+      "action": "rename"
+    },
+    {
+      "command": "/files.find",
+      "app": "files",
+      "action": "find"
+    },
+    {
+      "command": "/files.grep",
+      "app": "files",
+      "action": "grep"
+    },
+    {
+      "command": "/files.diff",
+      "app": "files",
+      "action": "diff"
+    },
+    {
+      "command": "/files.stat",
+      "app": "files",
+      "action": "stat"
+    },
+    {
+      "command": "/files.wc",
+      "app": "files",
+      "action": "wc"
+    },
+    {
+      "command": "/files.sort",
+      "app": "files",
+      "action": "sort"
+    },
+    {
+      "command": "/files.unique",
+      "app": "files",
+      "action": "unique"
+    },
+    {
+      "command": "/code.generate",
+      "app": "code",
+      "action": "generate"
+    },
+    {
+      "command": "/code.explain",
+      "app": "code",
+      "action": "explain"
+    },
+    {
+      "command": "/code.debug",
+      "app": "code",
+      "action": "debug"
+    },
+    {
+      "command": "/code.review",
+      "app": "code",
+      "action": "review"
+    },
+    {
+      "command": "/code.refactor",
+      "app": "code",
+      "action": "refactor"
+    },
+    {
+      "command": "/code.optimize",
+      "app": "code",
+      "action": "optimize"
+    },
+    {
+      "command": "/code.translate",
+      "app": "code",
+      "action": "translate"
+    },
+    {
+      "command": "/code.document",
+      "app": "code",
+      "action": "document"
+    },
+    {
+      "command": "/code.test",
+      "app": "code",
+      "action": "test"
+    },
+    {
+      "command": "/code.unittest",
+      "app": "code",
+      "action": "unittest"
+    },
+    {
+      "command": "/code.integrationtest",
+      "app": "code",
+      "action": "integrationtest"
+    },
+    {
+      "command": "/code.benchmark",
+      "app": "code",
+      "action": "benchmark"
+    },
+    {
+      "command": "/code.lint",
+      "app": "code",
+      "action": "lint"
+    },
+    {
+      "command": "/code.format",
+      "app": "code",
+      "action": "format"
+    },
+    {
+      "command": "/code.scaffold",
+      "app": "code",
+      "action": "scaffold"
+    },
+    {
+      "command": "/code.patch",
+      "app": "code",
+      "action": "patch"
+    },
+    {
+      "command": "/code.trace",
+      "app": "code",
+      "action": "trace"
+    },
+    {
+      "command": "/code.pseudocode",
+      "app": "code",
+      "action": "pseudocode"
+    },
+    {
+      "command": "/code.regex",
+      "app": "code",
+      "action": "regex"
+    },
+    {
+      "command": "/code.complexity",
+      "app": "code",
+      "action": "complexity"
+    },
+    {
+      "command": "/code.dependencies",
+      "app": "code",
+      "action": "dependencies"
+    },
+    {
+      "command": "/python.script",
+      "app": "python",
+      "action": "script"
+    },
+    {
+      "command": "/python.package",
+      "app": "python",
+      "action": "package"
+    },
+    {
+      "command": "/python.cli",
+      "app": "python",
+      "action": "cli"
+    },
+    {
+      "command": "/python.argparse",
+      "app": "python",
+      "action": "argparse"
+    },
+    {
+      "command": "/python.dataclass",
+      "app": "python",
+      "action": "dataclass"
+    },
+    {
+      "command": "/python.async",
+      "app": "python",
+      "action": "async"
+    },
+    {
+      "command": "/python.asyncio",
+      "app": "python",
+      "action": "asyncio"
+    },
+    {
+      "command": "/python.requests",
+      "app": "python",
+      "action": "requests"
+    },
+    {
+      "command": "/python.pandas",
+      "app": "python",
+      "action": "pandas"
+    },
+    {
+      "command": "/python.numpy",
+      "app": "python",
+      "action": "numpy"
+    },
+    {
+      "command": "/python.matplotlib",
+      "app": "python",
+      "action": "matplotlib"
+    },
+    {
+      "command": "/python.flask",
+      "app": "python",
+      "action": "flask"
+    },
+    {
+      "command": "/python.fastapi",
+      "app": "python",
+      "action": "fastapi"
+    },
+    {
+      "command": "/python.pytest",
+      "app": "python",
+      "action": "pytest"
+    },
+    {
+      "command": "/python.venv",
+      "app": "python",
+      "action": "venv"
+    },
+    {
+      "command": "/python.typing",
+      "app": "python",
+      "action": "typing"
+    },
+    {
+      "command": "/python.pathlib",
+      "app": "python",
+      "action": "pathlib"
+    },
+    {
+      "command": "/python.csv",
+      "app": "python",
+      "action": "csv"
+    },
+    {
+      "command": "/python.json",
+      "app": "python",
+      "action": "json"
+    },
+    {
+      "command": "/python.sqlite",
+      "app": "python",
+      "action": "sqlite"
+    },
+    {
+      "command": "/webdev.html",
+      "app": "webdev",
+      "action": "html"
+    },
+    {
+      "command": "/webdev.css",
+      "app": "webdev",
+      "action": "css"
+    },
+    {
+      "command": "/webdev.javascript",
+      "app": "webdev",
+      "action": "javascript"
+    },
+    {
+      "command": "/webdev.typescript",
+      "app": "webdev",
+      "action": "typescript"
+    },
+    {
+      "command": "/webdev.react",
+      "app": "webdev",
+      "action": "react"
+    },
+    {
+      "command": "/webdev.nextjs",
+      "app": "webdev",
+      "action": "nextjs"
+    },
+    {
+      "command": "/webdev.vue",
+      "app": "webdev",
+      "action": "vue"
+    },
+    {
+      "command": "/webdev.svelte",
+      "app": "webdev",
+      "action": "svelte"
+    },
+    {
+      "command": "/webdev.forms",
+      "app": "webdev",
+      "action": "forms"
+    },
+    {
+      "command": "/webdev.layout",
+      "app": "webdev",
+      "action": "layout"
+    },
+    {
+      "command": "/webdev.responsive",
+      "app": "webdev",
+      "action": "responsive"
+    },
+    {
+      "command": "/webdev.animation",
+      "app": "webdev",
+      "action": "animation"
+    },
+    {
+      "command": "/webdev.accessibility",
+      "app": "webdev",
+      "action": "accessibility"
+    },
+    {
+      "command": "/webdev.seo",
+      "app": "webdev",
+      "action": "seo"
+    },
+    {
+      "command": "/webdev.metadata",
+      "app": "webdev",
+      "action": "metadata"
+    },
+    {
+      "command": "/webdev.fetch",
+      "app": "webdev",
+      "action": "fetch"
+    },
+    {
+      "command": "/webdev.routing",
+      "app": "webdev",
+      "action": "routing"
+    },
+    {
+      "command": "/webdev.state",
+      "app": "webdev",
+      "action": "state"
+    },
+    {
+      "command": "/webdev.component",
+      "app": "webdev",
+      "action": "component"
+    },
+    {
+      "command": "/webdev.landingpage",
+      "app": "webdev",
+      "action": "landingpage"
+    },
+    {
+      "command": "/webdev.dashboard",
+      "app": "webdev",
+      "action": "dashboard"
+    },
+    {
+      "command": "/backend.api",
+      "app": "backend",
+      "action": "api"
+    },
+    {
+      "command": "/backend.rest",
+      "app": "backend",
+      "action": "rest"
+    },
+    {
+      "command": "/backend.graphql",
+      "app": "backend",
+      "action": "graphql"
+    },
+    {
+      "command": "/backend.schema",
+      "app": "backend",
+      "action": "schema"
+    },
+    {
+      "command": "/backend.migration",
+      "app": "backend",
+      "action": "migration"
+    },
+    {
+      "command": "/backend.validation",
+      "app": "backend",
+      "action": "validation"
+    },
+    {
+      "command": "/backend.auth",
+      "app": "backend",
+      "action": "auth"
+    },
+    {
+      "command": "/backend.session",
+      "app": "backend",
+      "action": "session"
+    },
+    {
+      "command": "/backend.permissions",
+      "app": "backend",
+      "action": "permissions"
+    },
+    {
+      "command": "/backend.cache",
+      "app": "backend",
+      "action": "cache"
+    },
+    {
+      "command": "/backend.queue",
+      "app": "backend",
+      "action": "queue"
+    },
+    {
+      "command": "/backend.webhook",
+      "app": "backend",
+      "action": "webhook"
+    },
+    {
+      "command": "/backend.pagination",
+      "app": "backend",
+      "action": "pagination"
+    },
+    {
+      "command": "/backend.filtering",
+      "app": "backend",
+      "action": "filtering"
+    },
+    {
+      "command": "/backend.logging",
+      "app": "backend",
+      "action": "logging"
+    },
+    {
+      "command": "/backend.monitoring",
+      "app": "backend",
+      "action": "monitoring"
+    },
+    {
+      "command": "/backend.healthcheck",
+      "app": "backend",
+      "action": "healthcheck"
+    },
+    {
+      "command": "/backend.ratelimit",
+      "app": "backend",
+      "action": "ratelimit"
+    },
+    {
+      "command": "/backend.errors",
+      "app": "backend",
+      "action": "errors"
+    },
+    {
+      "command": "/backend.openapi",
+      "app": "backend",
+      "action": "openapi"
+    },
+    {
+      "command": "/backend.storage",
+      "app": "backend",
+      "action": "storage"
+    },
+    {
+      "command": "/database.sql",
+      "app": "database",
+      "action": "sql"
+    },
+    {
+      "command": "/database.select",
+      "app": "database",
+      "action": "select"
+    },
+    {
+      "command": "/database.insert",
+      "app": "database",
+      "action": "insert"
+    },
+    {
+      "command": "/database.update",
+      "app": "database",
+      "action": "update"
+    },
+    {
+      "command": "/database.delete",
+      "app": "database",
+      "action": "delete"
+    },
+    {
+      "command": "/database.join",
+      "app": "database",
+      "action": "join"
+    },
+    {
+      "command": "/database.aggregate",
+      "app": "database",
+      "action": "aggregate"
+    },
+    {
+      "command": "/database.index",
+      "app": "database",
+      "action": "index"
+    },
+    {
+      "command": "/database.explain",
+      "app": "database",
+      "action": "explain"
+    },
+    {
+      "command": "/database.normalize",
+      "app": "database",
+      "action": "normalize"
+    },
+    {
+      "command": "/database.schema",
+      "app": "database",
+      "action": "schema"
+    },
+    {
+      "command": "/database.erd",
+      "app": "database",
+      "action": "erd"
+    },
+    {
+      "command": "/database.transaction",
+      "app": "database",
+      "action": "transaction"
+    },
+    {
+      "command": "/database.constraints",
+      "app": "database",
+      "action": "constraints"
+    },
+    {
+      "command": "/database.view",
+      "app": "database",
+      "action": "view"
+    },
+    {
+      "command": "/database.cte",
+      "app": "database",
+      "action": "cte"
+    },
+    {
+      "command": "/database.window",
+      "app": "database",
+      "action": "window"
+    },
+    {
+      "command": "/database.backup",
+      "app": "database",
+      "action": "backup"
+    },
+    {
+      "command": "/database.restore",
+      "app": "database",
+      "action": "restore"
+    },
+    {
+      "command": "/database.seed",
+      "app": "database",
+      "action": "seed"
+    },
+    {
+      "command": "/database.migration",
+      "app": "database",
+      "action": "migration"
+    },
+    {
+      "command": "/git.init",
+      "app": "git",
+      "action": "init"
+    },
+    {
+      "command": "/git.clone",
+      "app": "git",
+      "action": "clone"
+    },
+    {
+      "command": "/git.status",
+      "app": "git",
+      "action": "status"
+    },
+    {
+      "command": "/git.add",
+      "app": "git",
+      "action": "add"
+    },
+    {
+      "command": "/git.commit",
+      "app": "git",
+      "action": "commit"
+    },
+    {
+      "command": "/git.branch",
+      "app": "git",
+      "action": "branch"
+    },
+    {
+      "command": "/git.checkout",
+      "app": "git",
+      "action": "checkout"
+    },
+    {
+      "command": "/git.merge",
+      "app": "git",
+      "action": "merge"
+    },
+    {
+      "command": "/git.rebase",
+      "app": "git",
+      "action": "rebase"
+    },
+    {
+      "command": "/git.diff",
+      "app": "git",
+      "action": "diff"
+    },
+    {
+      "command": "/git.log",
+      "app": "git",
+      "action": "log"
+    },
+    {
+      "command": "/git.stash",
+      "app": "git",
+      "action": "stash"
+    },
+    {
+      "command": "/git.tag",
+      "app": "git",
+      "action": "tag"
+    },
+    {
+      "command": "/git.remote",
+      "app": "git",
+      "action": "remote"
+    },
+    {
+      "command": "/git.fetch",
+      "app": "git",
+      "action": "fetch"
+    },
+    {
+      "command": "/git.pull",
+      "app": "git",
+      "action": "pull"
+    },
+    {
+      "command": "/git.push",
+      "app": "git",
+      "action": "push"
+    },
+    {
+      "command": "/git.reset",
+      "app": "git",
+      "action": "reset"
+    },
+    {
+      "command": "/git.revert",
+      "app": "git",
+      "action": "revert"
+    },
+    {
+      "command": "/git.gitignore",
+      "app": "git",
+      "action": "gitignore"
+    },
+    {
+      "command": "/git.conflict",
+      "app": "git",
+      "action": "conflict"
+    },
+    {
+      "command": "/devops.docker",
+      "app": "devops",
+      "action": "docker"
+    },
+    {
+      "command": "/devops.compose",
+      "app": "devops",
+      "action": "compose"
+    },
+    {
+      "command": "/devops.dockerfile",
+      "app": "devops",
+      "action": "dockerfile"
+    },
+    {
+      "command": "/devops.ci",
+      "app": "devops",
+      "action": "ci"
+    },
+    {
+      "command": "/devops.cd",
+      "app": "devops",
+      "action": "cd"
+    },
+    {
+      "command": "/devops.pipeline",
+      "app": "devops",
+      "action": "pipeline"
+    },
+    {
+      "command": "/devops.release",
+      "app": "devops",
+      "action": "release"
+    },
+    {
+      "command": "/devops.changelog",
+      "app": "devops",
+      "action": "changelog"
+    },
+    {
+      "command": "/devops.version",
+      "app": "devops",
+      "action": "version"
+    },
+    {
+      "command": "/devops.config",
+      "app": "devops",
+      "action": "config"
+    },
+    {
+      "command": "/devops.environment",
+      "app": "devops",
+      "action": "environment"
+    },
+    {
+      "command": "/devops.build",
+      "app": "devops",
+      "action": "build"
+    },
+    {
+      "command": "/devops.deploy",
+      "app": "devops",
+      "action": "deploy"
+    },
+    {
+      "command": "/devops.rollback",
+      "app": "devops",
+      "action": "rollback"
+    },
+    {
+      "command": "/devops.healthcheck",
+      "app": "devops",
+      "action": "healthcheck"
+    },
+    {
+      "command": "/devops.logs",
+      "app": "devops",
+      "action": "logs"
+    },
+    {
+      "command": "/devops.metrics",
+      "app": "devops",
+      "action": "metrics"
+    },
+    {
+      "command": "/devops.alerts",
+      "app": "devops",
+      "action": "alerts"
+    },
+    {
+      "command": "/devops.uptime",
+      "app": "devops",
+      "action": "uptime"
+    },
+    {
+      "command": "/devops.backup",
+      "app": "devops",
+      "action": "backup"
+    },
+    {
+      "command": "/devops.restore",
+      "app": "devops",
+      "action": "restore"
+    },
+    {
+      "command": "/devops.runbook",
+      "app": "devops",
+      "action": "runbook"
+    },
+    {
+      "command": "/gamedev.concept",
+      "app": "gamedev",
+      "action": "concept"
+    },
+    {
+      "command": "/gamedev.mechanics",
+      "app": "gamedev",
+      "action": "mechanics"
+    },
+    {
+      "command": "/gamedev.loop",
+      "app": "gamedev",
+      "action": "loop"
+    },
+    {
+      "command": "/gamedev.level",
+      "app": "gamedev",
+      "action": "level"
+    },
+    {
+      "command": "/gamedev.quest",
+      "app": "gamedev",
+      "action": "quest"
+    },
+    {
+      "command": "/gamedev.inventory",
+      "app": "gamedev",
+      "action": "inventory"
+    },
+    {
+      "command": "/gamedev.movement",
+      "app": "gamedev",
+      "action": "movement"
+    },
+    {
+      "command": "/gamedev.camera",
+      "app": "gamedev",
+      "action": "camera"
+    },
+    {
+      "command": "/gamedev.ui",
+      "app": "gamedev",
+      "action": "ui"
+    },
+    {
+      "command": "/gamedev.multiplayer",
+      "app": "gamedev",
+      "action": "multiplayer"
+    },
+    {
+      "command": "/gamedev.matchmaking",
+      "app": "gamedev",
+      "action": "matchmaking"
+    },
+    {
+      "command": "/gamedev.save",
+      "app": "gamedev",
+      "action": "save"
+    },
+    {
+      "command": "/gamedev.load",
+      "app": "gamedev",
+      "action": "load"
+    },
+    {
+      "command": "/gamedev.npc",
+      "app": "gamedev",
+      "action": "npc"
+    },
+    {
+      "command": "/gamedev.dialogue",
+      "app": "gamedev",
+      "action": "dialogue"
+    },
+    {
+      "command": "/gamedev.economy",
+      "app": "gamedev",
+      "action": "economy"
+    },
+    {
+      "command": "/gamedev.balancing",
+      "app": "gamedev",
+      "action": "balancing"
+    },
+    {
+      "command": "/gamedev.prototype",
+      "app": "gamedev",
+      "action": "prototype"
+    },
+    {
+      "command": "/gamedev.playtest",
+      "app": "gamedev",
+      "action": "playtest"
+    },
+    {
+      "command": "/gamedev.roadmap",
+      "app": "gamedev",
+      "action": "roadmap"
+    },
+    {
+      "command": "/gamedev.assetlist",
+      "app": "gamedev",
+      "action": "assetlist"
+    },
+    {
+      "command": "/unity.script",
+      "app": "unity",
+      "action": "script"
+    },
+    {
+      "command": "/unity.component",
+      "app": "unity",
+      "action": "component"
+    },
+    {
+      "command": "/unity.input",
+      "app": "unity",
+      "action": "input"
+    },
+    {
+      "command": "/unity.movement",
+      "app": "unity",
+      "action": "movement"
+    },
+    {
+      "command": "/unity.camera",
+      "app": "unity",
+      "action": "camera"
+    },
+    {
+      "command": "/unity.physics",
+      "app": "unity",
+      "action": "physics"
+    },
+    {
+      "command": "/unity.collider",
+      "app": "unity",
+      "action": "collider"
+    },
+    {
+      "command": "/unity.raycast",
+      "app": "unity",
+      "action": "raycast"
+    },
+    {
+      "command": "/unity.ui",
+      "app": "unity",
+      "action": "ui"
+    },
+    {
+      "command": "/unity.canvas",
+      "app": "unity",
+      "action": "canvas"
+    },
+    {
+      "command": "/unity.textmeshpro",
+      "app": "unity",
+      "action": "textmeshpro"
+    },
+    {
+      "command": "/unity.prefab",
+      "app": "unity",
+      "action": "prefab"
+    },
+    {
+      "command": "/unity.scene",
+      "app": "unity",
+      "action": "scene"
+    },
+    {
+      "command": "/unity.animator",
+      "app": "unity",
+      "action": "animator"
+    },
+    {
+      "command": "/unity.coroutine",
+      "app": "unity",
+      "action": "coroutine"
+    },
+    {
+      "command": "/unity.audio",
+      "app": "unity",
+      "action": "audio"
+    },
+    {
+      "command": "/unity.pooling",
+      "app": "unity",
+      "action": "pooling"
+    },
+    {
+      "command": "/unity.scriptableobject",
+      "app": "unity",
+      "action": "scriptableobject"
+    },
+    {
+      "command": "/unity.networking",
+      "app": "unity",
+      "action": "networking"
+    },
+    {
+      "command": "/unity.editor",
+      "app": "unity",
+      "action": "editor"
+    },
+    {
+      "command": "/unity.profiler",
+      "app": "unity",
+      "action": "profiler"
+    },
+    {
+      "command": "/unity.build",
+      "app": "unity",
+      "action": "build"
+    },
+    {
+      "command": "/design.brief",
+      "app": "design",
+      "action": "brief"
+    },
+    {
+      "command": "/design.wireframe",
+      "app": "design",
+      "action": "wireframe"
+    },
+    {
+      "command": "/design.mockup",
+      "app": "design",
+      "action": "mockup"
+    },
+    {
+      "command": "/design.palette",
+      "app": "design",
+      "action": "palette"
+    },
+    {
+      "command": "/design.typography",
+      "app": "design",
+      "action": "typography"
+    },
+    {
+      "command": "/design.spacing",
+      "app": "design",
+      "action": "spacing"
+    },
+    {
+      "command": "/design.grid",
+      "app": "design",
+      "action": "grid"
+    },
+    {
+      "command": "/design.icons",
+      "app": "design",
+      "action": "icons"
+    },
+    {
+      "command": "/design.component",
+      "app": "design",
+      "action": "component"
+    },
+    {
+      "command": "/design.designsystem",
+      "app": "design",
+      "action": "designsystem"
+    },
+    {
+      "command": "/design.tokens",
+      "app": "design",
+      "action": "tokens"
+    },
+    {
+      "command": "/design.contrast",
+      "app": "design",
+      "action": "contrast"
+    },
+    {
+      "command": "/design.hierarchy",
+      "app": "design",
+      "action": "hierarchy"
+    },
+    {
+      "command": "/design.responsive",
+      "app": "design",
+      "action": "responsive"
+    },
+    {
+      "command": "/design.userflow",
+      "app": "design",
+      "action": "userflow"
+    },
+    {
+      "command": "/design.sitemap",
+      "app": "design",
+      "action": "sitemap"
+    },
+    {
+      "command": "/design.onboarding",
+      "app": "design",
+      "action": "onboarding"
+    },
+    {
+      "command": "/design.critique",
+      "app": "design",
+      "action": "critique"
+    },
+    {
+      "command": "/design.accessibility",
+      "app": "design",
+      "action": "accessibility"
+    },
+    {
+      "command": "/design.styleguide",
+      "app": "design",
+      "action": "styleguide"
+    },
+    {
+      "command": "/design.prototype",
+      "app": "design",
+      "action": "prototype"
+    },
+    {
+      "command": "/writing.draft",
+      "app": "writing",
+      "action": "draft"
+    },
+    {
+      "command": "/writing.rewrite",
+      "app": "writing",
+      "action": "rewrite"
+    },
+    {
+      "command": "/writing.edit",
+      "app": "writing",
+      "action": "edit"
+    },
+    {
+      "command": "/writing.proofread",
+      "app": "writing",
+      "action": "proofread"
+    },
+    {
+      "command": "/writing.summarize",
+      "app": "writing",
+      "action": "summarize"
+    },
+    {
+      "command": "/writing.expand",
+      "app": "writing",
+      "action": "expand"
+    },
+    {
+      "command": "/writing.shorten",
+      "app": "writing",
+      "action": "shorten"
+    },
+    {
+      "command": "/writing.outline",
+      "app": "writing",
+      "action": "outline"
+    },
+    {
+      "command": "/writing.headline",
+      "app": "writing",
+      "action": "headline"
+    },
+    {
+      "command": "/writing.title",
+      "app": "writing",
+      "action": "title"
+    },
+    {
+      "command": "/writing.email",
+      "app": "writing",
+      "action": "email"
+    },
+    {
+      "command": "/writing.letter",
+      "app": "writing",
+      "action": "letter"
+    },
+    {
+      "command": "/writing.memo",
+      "app": "writing",
+      "action": "memo"
+    },
+    {
+      "command": "/writing.proposal",
+      "app": "writing",
+      "action": "proposal"
+    },
+    {
+      "command": "/writing.report",
+      "app": "writing",
+      "action": "report"
+    },
+    {
+      "command": "/writing.article",
+      "app": "writing",
+      "action": "article"
+    },
+    {
+      "command": "/writing.essay",
+      "app": "writing",
+      "action": "essay"
+    },
+    {
+      "command": "/writing.story",
+      "app": "writing",
+      "action": "story"
+    },
+    {
+      "command": "/writing.dialogue",
+      "app": "writing",
+      "action": "dialogue"
+    },
+    {
+      "command": "/writing.bio",
+      "app": "writing",
+      "action": "bio"
+    },
+    {
+      "command": "/writing.tone",
+      "app": "writing",
+      "action": "tone"
+    },
+    {
+      "command": "/research.question",
+      "app": "research",
+      "action": "question"
+    },
+    {
+      "command": "/research.search",
+      "app": "research",
+      "action": "search"
+    },
+    {
+      "command": "/research.sources",
+      "app": "research",
+      "action": "sources"
+    },
+    {
+      "command": "/research.compare",
+      "app": "research",
+      "action": "compare"
+    },
+    {
+      "command": "/research.factcheck",
+      "app": "research",
+      "action": "factcheck"
+    },
+    {
+      "command": "/research.timeline",
+      "app": "research",
+      "action": "timeline"
+    },
+    {
+      "command": "/research.background",
+      "app": "research",
+      "action": "background"
+    },
+    {
+      "command": "/research.terminology",
+      "app": "research",
+      "action": "terminology"
+    },
+    {
+      "command": "/research.outline",
+      "app": "research",
+      "action": "outline"
+    },
+    {
+      "command": "/research.literature",
+      "app": "research",
+      "action": "literature"
+    },
+    {
+      "command": "/research.evidence",
+      "app": "research",
+      "action": "evidence"
+    },
+    {
+      "command": "/research.citations",
+      "app": "research",
+      "action": "citations"
+    },
+    {
+      "command": "/research.bibliography",
+      "app": "research",
+      "action": "bibliography"
+    },
+    {
+      "command": "/research.evaluate",
+      "app": "research",
+      "action": "evaluate"
+    },
+    {
+      "command": "/research.claims",
+      "app": "research",
+      "action": "claims"
+    },
+    {
+      "command": "/research.synthesize",
+      "app": "research",
+      "action": "synthesize"
+    },
+    {
+      "command": "/research.summary",
+      "app": "research",
+      "action": "summary"
+    },
+    {
+      "command": "/research.limitations",
+      "app": "research",
+      "action": "limitations"
+    },
+    {
+      "command": "/research.counterargument",
+      "app": "research",
+      "action": "counterargument"
+    },
+    {
+      "command": "/research.interview",
+      "app": "research",
+      "action": "interview"
+    },
+    {
+      "command": "/research.survey",
+      "app": "research",
+      "action": "survey"
+    },
+    {
+      "command": "/math.calculate",
+      "app": "math",
+      "action": "calculate"
+    },
+    {
+      "command": "/math.simplify",
+      "app": "math",
+      "action": "simplify"
+    },
+    {
+      "command": "/math.expand",
+      "app": "math",
+      "action": "expand"
+    },
+    {
+      "command": "/math.factor",
+      "app": "math",
+      "action": "factor"
+    },
+    {
+      "command": "/math.solve",
+      "app": "math",
+      "action": "solve"
+    },
+    {
+      "command": "/math.graph",
+      "app": "math",
+      "action": "graph"
+    },
+    {
+      "command": "/math.derivative",
+      "app": "math",
+      "action": "derivative"
+    },
+    {
+      "command": "/math.integral",
+      "app": "math",
+      "action": "integral"
+    },
+    {
+      "command": "/math.limit",
+      "app": "math",
+      "action": "limit"
+    },
+    {
+      "command": "/math.matrix",
+      "app": "math",
+      "action": "matrix"
+    },
+    {
+      "command": "/math.vector",
+      "app": "math",
+      "action": "vector"
+    },
+    {
+      "command": "/math.probability",
+      "app": "math",
+      "action": "probability"
+    },
+    {
+      "command": "/math.statistics",
+      "app": "math",
+      "action": "statistics"
+    },
+    {
+      "command": "/math.percentage",
+      "app": "math",
+      "action": "percentage"
+    },
+    {
+      "command": "/math.ratio",
+      "app": "math",
+      "action": "ratio"
+    },
+    {
+      "command": "/math.average",
+      "app": "math",
+      "action": "average"
+    },
+    {
+      "command": "/math.median",
+      "app": "math",
+      "action": "median"
+    },
+    {
+      "command": "/math.geometry",
+      "app": "math",
+      "action": "geometry"
+    },
+    {
+      "command": "/math.trigonometry",
+      "app": "math",
+      "action": "trigonometry"
+    },
+    {
+      "command": "/math.algebra",
+      "app": "math",
+      "action": "algebra"
+    },
+    {
+      "command": "/math.check",
+      "app": "math",
+      "action": "check"
+    },
+    {
+      "command": "/data.inspect",
+      "app": "data",
+      "action": "inspect"
+    },
+    {
+      "command": "/data.clean",
+      "app": "data",
+      "action": "clean"
+    },
+    {
+      "command": "/data.transform",
+      "app": "data",
+      "action": "transform"
+    },
+    {
+      "command": "/data.filter",
+      "app": "data",
+      "action": "filter"
+    },
+    {
+      "command": "/data.sort",
+      "app": "data",
+      "action": "sort"
+    },
+    {
+      "command": "/data.group",
+      "app": "data",
+      "action": "group"
+    },
+    {
+      "command": "/data.merge",
+      "app": "data",
+      "action": "merge"
+    },
+    {
+      "command": "/data.deduplicate",
+      "app": "data",
+      "action": "deduplicate"
+    },
+    {
+      "command": "/data.pivot",
+      "app": "data",
+      "action": "pivot"
+    },
+    {
+      "command": "/data.aggregate",
+      "app": "data",
+      "action": "aggregate"
+    },
+    {
+      "command": "/data.sample",
+      "app": "data",
+      "action": "sample"
+    },
+    {
+      "command": "/data.summarize",
+      "app": "data",
+      "action": "summarize"
+    },
+    {
+      "command": "/data.describe",
+      "app": "data",
+      "action": "describe"
+    },
+    {
+      "command": "/data.chart",
+      "app": "data",
+      "action": "chart"
+    },
+    {
+      "command": "/data.histogram",
+      "app": "data",
+      "action": "histogram"
+    },
+    {
+      "command": "/data.scatter",
+      "app": "data",
+      "action": "scatter"
+    },
+    {
+      "command": "/data.correlation",
+      "app": "data",
+      "action": "correlation"
+    },
+    {
+      "command": "/data.outliers",
+      "app": "data",
+      "action": "outliers"
+    },
+    {
+      "command": "/data.missing",
+      "app": "data",
+      "action": "missing"
+    },
+    {
+      "command": "/data.export",
+      "app": "data",
+      "action": "export"
+    },
+    {
+      "command": "/data.validate",
+      "app": "data",
+      "action": "validate"
+    },
+    {
+      "command": "/science.physics",
+      "app": "science",
+      "action": "physics"
+    },
+    {
+      "command": "/science.chemistry",
+      "app": "science",
+      "action": "chemistry"
+    },
+    {
+      "command": "/science.biology",
+      "app": "science",
+      "action": "biology"
+    },
+    {
+      "command": "/science.astronomy",
+      "app": "science",
+      "action": "astronomy"
+    },
+    {
+      "command": "/science.geology",
+      "app": "science",
+      "action": "geology"
+    },
+    {
+      "command": "/science.ecology",
+      "app": "science",
+      "action": "ecology"
+    },
+    {
+      "command": "/science.weather",
+      "app": "science",
+      "action": "weather"
+    },
+    {
+      "command": "/science.electricity",
+      "app": "science",
+      "action": "electricity"
+    },
+    {
+      "command": "/science.magnetism",
+      "app": "science",
+      "action": "magnetism"
+    },
+    {
+      "command": "/science.optics",
+      "app": "science",
+      "action": "optics"
+    },
+    {
+      "command": "/science.waves",
+      "app": "science",
+      "action": "waves"
+    },
+    {
+      "command": "/science.thermodynamics",
+      "app": "science",
+      "action": "thermodynamics"
+    },
+    {
+      "command": "/science.genetics",
+      "app": "science",
+      "action": "genetics"
+    },
+    {
+      "command": "/science.evolution",
+      "app": "science",
+      "action": "evolution"
+    },
+    {
+      "command": "/science.cells",
+      "app": "science",
+      "action": "cells"
+    },
+    {
+      "command": "/science.anatomy",
+      "app": "science",
+      "action": "anatomy"
+    },
+    {
+      "command": "/science.botany",
+      "app": "science",
+      "action": "botany"
+    },
+    {
+      "command": "/science.microbiology",
+      "app": "science",
+      "action": "microbiology"
+    },
+    {
+      "command": "/science.experiments",
+      "app": "science",
+      "action": "experiments"
+    },
+    {
+      "command": "/science.units",
+      "app": "science",
+      "action": "units"
+    },
+    {
+      "command": "/science.hypothesis",
+      "app": "science",
+      "action": "hypothesis"
+    },
+    {
+      "command": "/study.explain",
+      "app": "study",
+      "action": "explain"
+    },
+    {
+      "command": "/study.quiz",
+      "app": "study",
+      "action": "quiz"
+    },
+    {
+      "command": "/study.flashcards",
+      "app": "study",
+      "action": "flashcards"
+    },
+    {
+      "command": "/study.practice",
+      "app": "study",
+      "action": "practice"
+    },
+    {
+      "command": "/study.hints",
+      "app": "study",
+      "action": "hints"
+    },
+    {
+      "command": "/study.teach",
+      "app": "study",
+      "action": "teach"
+    },
+    {
+      "command": "/study.lesson",
+      "app": "study",
+      "action": "lesson"
+    },
+    {
+      "command": "/study.notes",
+      "app": "study",
+      "action": "notes"
+    },
+    {
+      "command": "/study.outline",
+      "app": "study",
+      "action": "outline"
+    },
+    {
+      "command": "/study.review",
+      "app": "study",
+      "action": "review"
+    },
+    {
+      "command": "/study.mnemonic",
+      "app": "study",
+      "action": "mnemonic"
+    },
+    {
+      "command": "/study.glossary",
+      "app": "study",
+      "action": "glossary"
+    },
+    {
+      "command": "/study.examples",
+      "app": "study",
+      "action": "examples"
+    },
+    {
+      "command": "/study.worksheet",
+      "app": "study",
+      "action": "worksheet"
+    },
+    {
+      "command": "/study.checkanswer",
+      "app": "study",
+      "action": "checkanswer"
+    },
+    {
+      "command": "/study.studyplan",
+      "app": "study",
+      "action": "studyplan"
+    },
+    {
+      "command": "/study.schedule",
+      "app": "study",
+      "action": "schedule"
+    },
+    {
+      "command": "/study.concepts",
+      "app": "study",
+      "action": "concepts"
+    },
+    {
+      "command": "/study.analogy",
+      "app": "study",
+      "action": "analogy"
+    },
+    {
+      "command": "/study.challenge",
+      "app": "study",
+      "action": "challenge"
+    },
+    {
+      "command": "/study.progress",
+      "app": "study",
+      "action": "progress"
+    },
+    {
+      "command": "/productivity.todo",
+      "app": "productivity",
+      "action": "todo"
+    },
+    {
+      "command": "/productivity.add",
+      "app": "productivity",
+      "action": "add"
+    },
+    {
+      "command": "/productivity.complete",
+      "app": "productivity",
+      "action": "complete"
+    },
+    {
+      "command": "/productivity.remove",
+      "app": "productivity",
+      "action": "remove"
+    },
+    {
+      "command": "/productivity.prioritize",
+      "app": "productivity",
+      "action": "prioritize"
+    },
+    {
+      "command": "/productivity.agenda",
+      "app": "productivity",
+      "action": "agenda"
+    },
+    {
+      "command": "/productivity.plan",
+      "app": "productivity",
+      "action": "plan"
+    },
+    {
+      "command": "/productivity.schedule",
+      "app": "productivity",
+      "action": "schedule"
+    },
+    {
+      "command": "/productivity.checklist",
+      "app": "productivity",
+      "action": "checklist"
+    },
+    {
+      "command": "/productivity.calendar",
+      "app": "productivity",
+      "action": "calendar"
+    },
+    {
+      "command": "/productivity.timeblock",
+      "app": "productivity",
+      "action": "timeblock"
+    },
+    {
+      "command": "/productivity.goals",
+      "app": "productivity",
+      "action": "goals"
+    },
+    {
+      "command": "/productivity.milestones",
+      "app": "productivity",
+      "action": "milestones"
+    },
+    {
+      "command": "/productivity.habit",
+      "app": "productivity",
+      "action": "habit"
+    },
+    {
+      "command": "/productivity.notes",
+      "app": "productivity",
+      "action": "notes"
+    },
+    {
+      "command": "/productivity.journal",
+      "app": "productivity",
+      "action": "journal"
+    },
+    {
+      "command": "/productivity.decision",
+      "app": "productivity",
+      "action": "decision"
+    },
+    {
+      "command": "/productivity.meeting",
+      "app": "productivity",
+      "action": "meeting"
+    },
+    {
+      "command": "/productivity.minutes",
+      "app": "productivity",
+      "action": "minutes"
+    },
+    {
+      "command": "/productivity.reminder",
+      "app": "productivity",
+      "action": "reminder"
+    },
+    {
+      "command": "/productivity.review",
+      "app": "productivity",
+      "action": "review"
+    },
+    {
+      "command": "/creative.brainstorm",
+      "app": "creative",
+      "action": "brainstorm"
+    },
+    {
+      "command": "/creative.names",
+      "app": "creative",
+      "action": "names"
+    },
+    {
+      "command": "/creative.slogans",
+      "app": "creative",
+      "action": "slogans"
+    },
+    {
+      "command": "/creative.plot",
+      "app": "creative",
+      "action": "plot"
+    },
+    {
+      "command": "/creative.characters",
+      "app": "creative",
+      "action": "characters"
+    },
+    {
+      "command": "/creative.setting",
+      "app": "creative",
+      "action": "setting"
+    },
+    {
+      "command": "/creative.worldbuilding",
+      "app": "creative",
+      "action": "worldbuilding"
+    },
+    {
+      "command": "/creative.dialogue",
+      "app": "creative",
+      "action": "dialogue"
+    },
+    {
+      "command": "/creative.scene",
+      "app": "creative",
+      "action": "scene"
+    },
+    {
+      "command": "/creative.premise",
+      "app": "creative",
+      "action": "premise"
+    },
+    {
+      "command": "/creative.concept",
+      "app": "creative",
+      "action": "concept"
+    },
+    {
+      "command": "/creative.storyboard",
+      "app": "creative",
+      "action": "storyboard"
+    },
+    {
+      "command": "/creative.poem",
+      "app": "creative",
+      "action": "poem"
+    },
+    {
+      "command": "/creative.joke",
+      "app": "creative",
+      "action": "joke"
+    },
+    {
+      "command": "/creative.riddle",
+      "app": "creative",
+      "action": "riddle"
+    },
+    {
+      "command": "/creative.prompt",
+      "app": "creative",
+      "action": "prompt"
+    },
+    {
+      "command": "/creative.campaign",
+      "app": "creative",
+      "action": "campaign"
+    },
+    {
+      "command": "/creative.description",
+      "app": "creative",
+      "action": "description"
+    },
+    {
+      "command": "/creative.theme",
+      "app": "creative",
+      "action": "theme"
+    },
+    {
+      "command": "/creative.mood",
+      "app": "creative",
+      "action": "mood"
+    },
+    {
+      "command": "/creative.script",
+      "app": "creative",
+      "action": "script"
+    },
+    {
+      "command": "/media.imageprompt",
+      "app": "media",
+      "action": "imageprompt"
+    },
+    {
+      "command": "/media.storyboard",
+      "app": "media",
+      "action": "storyboard"
+    },
+    {
+      "command": "/media.shotlist",
+      "app": "media",
+      "action": "shotlist"
+    },
+    {
+      "command": "/media.caption",
+      "app": "media",
+      "action": "caption"
+    },
+    {
+      "command": "/media.transcript",
+      "app": "media",
+      "action": "transcript"
+    },
+    {
+      "command": "/media.summarize",
+      "app": "media",
+      "action": "summarize"
+    },
+    {
+      "command": "/media.subtitles",
+      "app": "media",
+      "action": "subtitles"
+    },
+    {
+      "command": "/media.thumbnail",
+      "app": "media",
+      "action": "thumbnail"
+    },
+    {
+      "command": "/media.title",
+      "app": "media",
+      "action": "title"
+    },
+    {
+      "command": "/media.description",
+      "app": "media",
+      "action": "description"
+    },
+    {
+      "command": "/media.tags",
+      "app": "media",
+      "action": "tags"
+    },
+    {
+      "command": "/media.podcast",
+      "app": "media",
+      "action": "podcast"
+    },
+    {
+      "command": "/media.outline",
+      "app": "media",
+      "action": "outline"
+    },
+    {
+      "command": "/media.narration",
+      "app": "media",
+      "action": "narration"
+    },
+    {
+      "command": "/media.audioedit",
+      "app": "media",
+      "action": "audioedit"
+    },
+    {
+      "command": "/media.videoedit",
+      "app": "media",
+      "action": "videoedit"
+    },
+    {
+      "command": "/media.colorgrade",
+      "app": "media",
+      "action": "colorgrade"
+    },
+    {
+      "command": "/media.composition",
+      "app": "media",
+      "action": "composition"
+    },
+    {
+      "command": "/media.framing",
+      "app": "media",
+      "action": "framing"
+    },
+    {
+      "command": "/media.credits",
+      "app": "media",
+      "action": "credits"
+    },
+    {
+      "command": "/business.idea",
+      "app": "business",
+      "action": "idea"
+    },
+    {
+      "command": "/business.market",
+      "app": "business",
+      "action": "market"
+    },
+    {
+      "command": "/business.audience",
+      "app": "business",
+      "action": "audience"
+    },
+    {
+      "command": "/business.persona",
+      "app": "business",
+      "action": "persona"
+    },
+    {
+      "command": "/business.competitor",
+      "app": "business",
+      "action": "competitor"
+    },
+    {
+      "command": "/business.positioning",
+      "app": "business",
+      "action": "positioning"
+    },
+    {
+      "command": "/business.branding",
+      "app": "business",
+      "action": "branding"
+    },
+    {
+      "command": "/business.pricing",
+      "app": "business",
+      "action": "pricing"
+    },
+    {
+      "command": "/business.costs",
+      "app": "business",
+      "action": "costs"
+    },
+    {
+      "command": "/business.revenue",
+      "app": "business",
+      "action": "revenue"
+    },
+    {
+      "command": "/business.breakeven",
+      "app": "business",
+      "action": "breakeven"
+    },
+    {
+      "command": "/business.swot",
+      "app": "business",
+      "action": "swot"
+    },
+    {
+      "command": "/business.roadmap",
+      "app": "business",
+      "action": "roadmap"
+    },
+    {
+      "command": "/business.pitch",
+      "app": "business",
+      "action": "pitch"
+    },
+    {
+      "command": "/business.proposal",
+      "app": "business",
+      "action": "proposal"
+    },
+    {
+      "command": "/business.operations",
+      "app": "business",
+      "action": "operations"
+    },
+    {
+      "command": "/business.survey",
+      "app": "business",
+      "action": "survey"
+    },
+    {
+      "command": "/business.feedback",
+      "app": "business",
+      "action": "feedback"
+    },
+    {
+      "command": "/business.metrics",
+      "app": "business",
+      "action": "metrics"
+    },
+    {
+      "command": "/business.launch",
+      "app": "business",
+      "action": "launch"
+    },
+    {
+      "command": "/business.forecast",
+      "app": "business",
+      "action": "forecast"
+    },
+    {
+      "command": "/utilities.convert",
+      "app": "utilities",
+      "action": "convert"
+    },
+    {
+      "command": "/utilities.timestamp",
+      "app": "utilities",
+      "action": "timestamp"
+    },
+    {
+      "command": "/utilities.date",
+      "app": "utilities",
+      "action": "date"
+    },
+    {
+      "command": "/utilities.duration",
+      "app": "utilities",
+      "action": "duration"
+    },
+    {
+      "command": "/utilities.timezone",
+      "app": "utilities",
+      "action": "timezone"
+    },
+    {
+      "command": "/utilities.percent",
+      "app": "utilities",
+      "action": "percent"
+    },
+    {
+      "command": "/utilities.ratio",
+      "app": "utilities",
+      "action": "ratio"
+    },
+    {
+      "command": "/utilities.unit",
+      "app": "utilities",
+      "action": "unit"
+    },
+    {
+      "command": "/utilities.base64",
+      "app": "utilities",
+      "action": "base64"
+    },
+    {
+      "command": "/utilities.encode",
+      "app": "utilities",
+      "action": "encode"
+    },
+    {
+      "command": "/utilities.decode",
+      "app": "utilities",
+      "action": "decode"
+    },
+    {
+      "command": "/utilities.hash",
+      "app": "utilities",
+      "action": "hash"
+    },
+    {
+      "command": "/utilities.uuid",
+      "app": "utilities",
+      "action": "uuid"
+    },
+    {
+      "command": "/utilities.random",
+      "app": "utilities",
+      "action": "random"
+    },
+    {
+      "command": "/utilities.password",
+      "app": "utilities",
+      "action": "password"
+    },
+    {
+      "command": "/utilities.slug",
+      "app": "utilities",
+      "action": "slug"
+    },
+    {
+      "command": "/utilities.escape",
+      "app": "utilities",
+      "action": "escape"
+    },
+    {
+      "command": "/utilities.unescape",
+      "app": "utilities",
+      "action": "unescape"
+    },
+    {
+      "command": "/utilities.csv",
+      "app": "utilities",
+      "action": "csv"
+    },
+    {
+      "command": "/utilities.json",
+      "app": "utilities",
+      "action": "json"
+    },
+    {
+      "command": "/utilities.yaml",
+      "app": "utilities",
+      "action": "yaml"
+    },
+    {
+      "command": "/network.dns",
+      "app": "network",
+      "action": "dns"
+    },
+    {
+      "command": "/network.http",
+      "app": "network",
+      "action": "http"
+    },
+    {
+      "command": "/network.https",
+      "app": "network",
+      "action": "https"
+    },
+    {
+      "command": "/network.tls",
+      "app": "network",
+      "action": "tls"
+    },
+    {
+      "command": "/network.ip",
+      "app": "network",
+      "action": "ip"
+    },
+    {
+      "command": "/network.subnet",
+      "app": "network",
+      "action": "subnet"
+    },
+    {
+      "command": "/network.ports",
+      "app": "network",
+      "action": "ports"
+    },
+    {
+      "command": "/network.latency",
+      "app": "network",
+      "action": "latency"
+    },
+    {
+      "command": "/network.bandwidth",
+      "app": "network",
+      "action": "bandwidth"
+    },
+    {
+      "command": "/network.protocols",
+      "app": "network",
+      "action": "protocols"
+    },
+    {
+      "command": "/network.request",
+      "app": "network",
+      "action": "request"
+    },
+    {
+      "command": "/network.response",
+      "app": "network",
+      "action": "response"
+    },
+    {
+      "command": "/network.headers",
+      "app": "network",
+      "action": "headers"
+    },
+    {
+      "command": "/network.cookies",
+      "app": "network",
+      "action": "cookies"
+    },
+    {
+      "command": "/network.cors",
+      "app": "network",
+      "action": "cors"
+    },
+    {
+      "command": "/network.websocket",
+      "app": "network",
+      "action": "websocket"
+    },
+    {
+      "command": "/network.troubleshooting",
+      "app": "network",
+      "action": "troubleshooting"
+    },
+    {
+      "command": "/network.diagram",
+      "app": "network",
+      "action": "diagram"
+    },
+    {
+      "command": "/network.firewall",
+      "app": "network",
+      "action": "firewall"
+    },
+    {
+      "command": "/network.concepts",
+      "app": "network",
+      "action": "concepts"
+    },
+    {
+      "command": "/network.privacy",
+      "app": "network",
+      "action": "privacy"
+    },
+    {
+      "command": "/security.audit",
+      "app": "security",
+      "action": "audit"
+    },
+    {
+      "command": "/security.threatmodel",
+      "app": "security",
+      "action": "threatmodel"
+    },
+    {
+      "command": "/security.passwordpolicy",
+      "app": "security",
+      "action": "passwordpolicy"
+    },
+    {
+      "command": "/security.secretsreview",
+      "app": "security",
+      "action": "secretsreview"
+    },
+    {
+      "command": "/security.dependencies",
+      "app": "security",
+      "action": "dependencies"
+    },
+    {
+      "command": "/security.permissions",
+      "app": "security",
+      "action": "permissions"
+    },
+    {
+      "command": "/security.inputvalidation",
+      "app": "security",
+      "action": "inputvalidation"
+    },
+    {
+      "command": "/security.privacy",
+      "app": "security",
+      "action": "privacy"
+    },
+    {
+      "command": "/security.securecoding",
+      "app": "security",
+      "action": "securecoding"
+    },
+    {
+      "command": "/security.backup",
+      "app": "security",
+      "action": "backup"
+    },
+    {
+      "command": "/security.recovery",
+      "app": "security",
+      "action": "recovery"
+    },
+    {
+      "command": "/security.incidentresponse",
+      "app": "security",
+      "action": "incidentresponse"
+    },
+    {
+      "command": "/security.phishingawareness",
+      "app": "security",
+      "action": "phishingawareness"
+    },
+    {
+      "command": "/security.patchplan",
+      "app": "security",
+      "action": "patchplan"
+    },
+    {
+      "command": "/security.risk",
+      "app": "security",
+      "action": "risk"
+    },
+    {
+      "command": "/security.review",
+      "app": "security",
+      "action": "review"
+    },
+    {
+      "command": "/security.configuration",
+      "app": "security",
+      "action": "configuration"
+    },
+    {
+      "command": "/security.sandbox",
+      "app": "security",
+      "action": "sandbox"
+    },
+    {
+      "command": "/security.logging",
+      "app": "security",
+      "action": "logging"
+    },
+    {
+      "command": "/security.encryption",
+      "app": "security",
+      "action": "encryption"
+    },
+    {
+      "command": "/security.checklist",
+      "app": "security",
+      "action": "checklist"
+    },
+    {
+      "command": "/docs.markdown",
+      "app": "docs",
+      "action": "markdown"
+    },
+    {
+      "command": "/docs.readme",
+      "app": "docs",
+      "action": "readme"
+    },
+    {
+      "command": "/docs.changelog",
+      "app": "docs",
+      "action": "changelog"
+    },
+    {
+      "command": "/docs.license",
+      "app": "docs",
+      "action": "license"
+    },
+    {
+      "command": "/docs.guide",
+      "app": "docs",
+      "action": "guide"
+    },
+    {
+      "command": "/docs.manual",
+      "app": "docs",
+      "action": "manual"
+    },
+    {
+      "command": "/docs.tutorial",
+      "app": "docs",
+      "action": "tutorial"
+    },
+    {
+      "command": "/docs.faq",
+      "app": "docs",
+      "action": "faq"
+    },
+    {
+      "command": "/docs.reference",
+      "app": "docs",
+      "action": "reference"
+    },
+    {
+      "command": "/docs.specification",
+      "app": "docs",
+      "action": "specification"
+    },
+    {
+      "command": "/docs.requirements",
+      "app": "docs",
+      "action": "requirements"
+    },
+    {
+      "command": "/docs.architecture",
+      "app": "docs",
+      "action": "architecture"
+    },
+    {
+      "command": "/docs.decision",
+      "app": "docs",
+      "action": "decision"
+    },
+    {
+      "command": "/docs.glossary",
+      "app": "docs",
+      "action": "glossary"
+    },
+    {
+      "command": "/docs.table",
+      "app": "docs",
+      "action": "table"
+    },
+    {
+      "command": "/docs.template",
+      "app": "docs",
+      "action": "template"
+    },
+    {
+      "command": "/docs.release",
+      "app": "docs",
+      "action": "release"
+    },
+    {
+      "command": "/docs.notes",
+      "app": "docs",
+      "action": "notes"
+    },
+    {
+      "command": "/docs.checklist",
+      "app": "docs",
+      "action": "checklist"
+    },
+    {
+      "command": "/docs.convert",
+      "app": "docs",
+      "action": "convert"
+    },
+    {
+      "command": "/docs.export",
+      "app": "docs",
+      "action": "export"
+    }
+  ]
+}
